@@ -1,1 +1,1 @@
---platform linux/arm64 louislam/uptime-kuma:2
+ghcr.io/maziggy/bambuddy:latest
