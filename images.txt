@@ -1,1 +1,1 @@
-ghcr.io/maziggy/bambuddy:latest
+paradedb/paradedb:0.27.1-pg17
